@@ -1,0 +1,81 @@
+name: backend-ci
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/**"
+      - ".github/workflows/backend-ci.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "backend/**"
+      - ".github/workflows/backend-ci.yml"
+
+defaults:
+  run:
+    working-directory: backend
+
+jobs:
+  build-and-test:
+    name: Verify & test
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: bharat_earth_ci
+          POSTGRES_USER: bharat_earth
+          POSTGRES_PASSWORD: bharat_earth
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U bharat_earth -d bharat_earth_ci"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+          cache-dependency-path: backend/pom.xml
+
+      - name: Verify formatting
+        run: mvn -B spotless:check
+
+      - name: Compile
+        run: mvn -B compile
+
+      - name: Test
+        env:
+          DB_URL: jdbc:postgresql://localhost:5432/bharat_earth_ci
+          DB_USERNAME: bharat_earth
+          DB_PASSWORD: bharat_earth
+          REDIS_HOST: localhost
+          REDIS_PORT: 6379
+        run: mvn -B test
+
+      - name: Package
+        run: mvn -B package -DskipTests
+
+      - name: Upload jar artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: backend-jar
+          path: backend/target/bharat-earth-backend.jar
+          retention-days: 7

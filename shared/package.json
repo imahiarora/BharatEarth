@@ -1,0 +1,9 @@
+{
+  "name": "@bharat-earth/shared",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Type contracts shared between the Bharat Earth frontend and backend. Kept dependency-free and type-only so it can be consumed directly from source without a build step.",
+  "type": "module",
+  "main": "types/index.ts",
+  "types": "types/index.ts"
+}

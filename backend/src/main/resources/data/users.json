@@ -1,0 +1,23 @@
+[
+  {
+    "id": "46cc18cb-ed6e-4925-8597-d910961d3b7b",
+    "email": "admin@bharatearth.dev",
+    "password": "Passw0rd!",
+    "fullName": "Bharat Earth Admin",
+    "roles": ["ADMIN"]
+  },
+  {
+    "id": "f70c75dd-d133-41a4-a7d7-ce49ea5de4c3",
+    "email": "analyst@bharatearth.dev",
+    "password": "Passw0rd!",
+    "fullName": "Bharat Earth Analyst",
+    "roles": ["ANALYST"]
+  },
+  {
+    "id": "a61515a8-785e-4813-b220-eb7ef2dfaa60",
+    "email": "viewer@bharatearth.dev",
+    "password": "Passw0rd!",
+    "fullName": "Bharat Earth Viewer",
+    "roles": ["VIEWER"]
+  }
+]

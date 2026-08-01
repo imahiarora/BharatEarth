@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -)",
+      "Bash(npm run *)",
+      "Bash(node shot2.js)",
+      "Bash(node shot3.js)",
+      "Bash(lsof -ti:5173 -sTCP:LISTEN)",
+      "Bash(lsof -ti:8080 -sTCP:LISTEN)",
+      "Bash(node shot4.js)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}

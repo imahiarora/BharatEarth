@@ -1,0 +1,63 @@
+[
+  {
+    "id": "de428f62-35be-425f-a53a-98a8a6d5dbc4",
+    "title": "Maharashtra Infrastructure Portfolio — Q1 Review",
+    "type": "PROJECT_STATUS",
+    "regionId": "a2f31458-b6b0-4a57-8333-2fceef682c01",
+    "summary": "Portfolio-level review of active infrastructure projects tracked in Maharashtra, covering budget utilization and schedule adherence.",
+    "generatedAt": "2026-01-15T09:00:00Z",
+    "content": [
+      { "heading": "Overview", "body": "Maharashtra's tracked portfolio remains anchored by the Mumbai Metro Line 3 corridor, currently the region's largest active capital project by budget." },
+      { "heading": "Budget utilization", "body": "Aggregate spend is tracking in line with approved allocations; no projects in this region are currently flagged for budget overrun." },
+      { "heading": "Schedule", "body": "Metro Line 3 remains on its published completion trajectory; no schedule slippage has been recorded this quarter." }
+    ]
+  },
+  {
+    "id": "228fe7a8-15a6-44a2-8743-acaf5e44c82b",
+    "title": "Karnataka Environmental & Energy Outlook",
+    "type": "ENVIRONMENTAL",
+    "regionId": "535bbb9e-0fc3-43a3-a983-a6035d4034f4",
+    "summary": "Renewable capacity and green-cover trends for Karnataka, referencing the region's active simulation scenarios.",
+    "generatedAt": "2026-01-20T09:00:00Z",
+    "content": [
+      { "heading": "Renewable capacity", "body": "The 'Bengaluru Renewable & Water Resilience' scenario models a 60% intensity solar capacity buildout over 18 months, materially improving projected energy grid reliability." },
+      { "heading": "Water resilience", "body": "Paired water-infrastructure investment is projected to reduce flood risk while improving water availability ahead of monsoon season." }
+    ]
+  },
+  {
+    "id": "3ac02a34-d8d8-44e6-98bf-19bc694824f8",
+    "title": "Delhi Smart City Program — Simulation Summary",
+    "type": "SIMULATION_SUMMARY",
+    "regionId": "e814d9aa-7cef-4f2d-abd7-7e47ab80b990",
+    "summary": "Projected impact of the Delhi Smart City & Flood Defense scenario across the platform's tracked twin metrics.",
+    "generatedAt": "2026-01-25T09:00:00Z",
+    "content": [
+      { "heading": "Scenario composition", "body": "Combines a smart-city digital governance rollout, Yamuna floodplain flood defenses, and tertiary hospital capacity expansion over a 48-month horizon." },
+      { "heading": "Expected outcomes", "body": "Modeled results show meaningful reductions in flood risk and improvements in infrastructure readiness and citizen happiness by the end of the scenario horizon; run the scenario via the Simulation module for exact figures." }
+    ]
+  },
+  {
+    "id": "6f9daf5b-6ae2-437f-b59f-69b1f22b7e00",
+    "title": "National Infrastructure Portfolio — Cross-Region Summary",
+    "type": "REGIONAL_IMPACT",
+    "regionId": null,
+    "summary": "Cross-region rollup of all tracked Mission Planner projects, spanning transit, energy, water and social infrastructure.",
+    "generatedAt": "2026-01-28T09:00:00Z",
+    "content": [
+      { "heading": "Portfolio composition", "body": "Tracked projects span metro rail, airports, dams, solar farms, smart cities, hospitals and highways across eight states and union territories." },
+      { "heading": "Where to look next", "body": "See the Analytics module's /analytics/overview endpoint for live totals by project type and status." }
+    ]
+  },
+  {
+    "id": "b4454dc5-1598-4f41-8271-f9f3eb9ae958",
+    "title": "Andhra Pradesh Capital Region Development",
+    "type": "PROJECT_STATUS",
+    "regionId": "369d014a-fa4a-4405-885d-4647fe905956",
+    "summary": "Status of the Amaravati Smart City and Polavaram Multipurpose Project, the region's two flagship capital investments.",
+    "generatedAt": "2026-02-01T09:00:00Z",
+    "content": [
+      { "heading": "Amaravati Smart City", "body": "Early-stage planned development; progress remains in the initial phase with the majority of the budget still uncommitted." },
+      { "heading": "Polavaram Multipurpose Project", "body": "Irrigation and hydroelectric works remain in progress, with the majority of construction milestones complete." }
+    ]
+  }
+]

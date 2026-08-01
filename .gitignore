@@ -1,0 +1,32 @@
+# --- Environment -----------------------------------------------------------
+.env
+.env.local
+!.env.example
+!frontend/.env.example
+!backend/.env.example
+
+# --- Frontend (Node/Vite) -------------------------------------------------
+frontend/node_modules
+frontend/dist
+frontend/coverage
+frontend/*.local
+shared/node_modules
+
+# --- Backend (Maven) -------------------------------------------------------
+backend/target
+backend/*.log
+backend/logs
+
+# --- IDE ---------------------------------------------------------------
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.iml
+.DS_Store
+
+# --- Logs -----------------------------------------------------------------
+*.log
+npm-debug.log*
+
+# --- Docker -----------------------------------------------------------
+docker/**/data

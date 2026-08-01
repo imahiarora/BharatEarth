@@ -1,0 +1,46 @@
+[
+  {
+    "id": "4d9e5e39-b5e4-4938-ad83-91ce1ce37239",
+    "name": "Mumbai Transit & Green Cover Expansion",
+    "regionId": "a2f31458-b6b0-4a57-8333-2fceef682c01",
+    "description": "Scaling up metro capacity alongside an afforestation drive to curb traffic-linked emissions.",
+    "durationMonths": 36,
+    "budgetCapInrCrore": 45000,
+    "interventions": [
+      { "type": "METRO_EXPANSION", "intensity": 70, "startMonth": 0, "durationMonths": 24, "label": "Metro Line 4 extension" },
+      { "type": "AFFORESTATION", "intensity": 40, "startMonth": 3, "durationMonths": 30, "label": "Coastal green belt" },
+      { "type": "TRAFFIC_MANAGEMENT", "intensity": 55, "startMonth": 0, "durationMonths": 12, "label": "Smart signaling rollout" }
+    ],
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "7b40438b-765b-4c68-891a-dbc8fac2a200",
+    "name": "Bengaluru Renewable & Water Resilience",
+    "regionId": "535bbb9e-0fc3-43a3-a983-a6035d4034f4",
+    "description": "Solar capacity buildout paired with water infrastructure upgrades ahead of monsoon season.",
+    "durationMonths": 24,
+    "budgetCapInrCrore": 20000,
+    "interventions": [
+      { "type": "SOLAR_CAPACITY", "intensity": 60, "startMonth": 0, "durationMonths": 18, "label": "Utility-scale solar parks" },
+      { "type": "WATER_INFRASTRUCTURE", "intensity": 50, "startMonth": 2, "durationMonths": 20, "label": "Lake rejuvenation + pipelines" }
+    ],
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "fc0fefbb-e99f-4a43-b5a6-aa6984fcf291",
+    "name": "Delhi Smart City & Flood Defense",
+    "regionId": "e814d9aa-7cef-4f2d-abd7-7e47ab80b990",
+    "description": "Digital-governance modernization combined with flood defense works along the Yamuna floodplain.",
+    "durationMonths": 48,
+    "budgetCapInrCrore": 60000,
+    "interventions": [
+      { "type": "SMART_CITY_INITIATIVE", "intensity": 65, "startMonth": 0, "durationMonths": 36, "label": "Digital governance rollout" },
+      { "type": "FLOOD_DEFENSE", "intensity": 45, "startMonth": 6, "durationMonths": 30, "label": "Yamuna floodplain embankments" },
+      { "type": "HOSPITAL_EXPANSION", "intensity": 35, "startMonth": 0, "durationMonths": 24, "label": "Tertiary care capacity" }
+    ],
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  }
+]

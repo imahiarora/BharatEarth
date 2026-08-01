@@ -1,0 +1,362 @@
+[
+  {
+    "id": "dd6ed5ae-5b1c-4a8a-8042-4c8b04c2ef0b",
+    "name": "Amaravati District",
+    "regionId": "369d014a-fa4a-4405-885d-4647fe905956",
+    "centroidLat": 16.5062,
+    "centroidLng": 80.518,
+    "population": 103000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "9b2963ec-47c3-4394-abea-335246230ddb",
+    "name": "Itanagar District",
+    "regionId": "21395243-41d5-4f87-ad9c-8498fc1aa7f1",
+    "centroidLat": 27.0844,
+    "centroidLng": 93.6053,
+    "population": 59000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "fe4b73d2-1fd4-476e-aa77-23a26298b56a",
+    "name": "Guwahati District",
+    "regionId": "5bf8688b-d8dd-49e2-8ed6-d6b8ce333c0f",
+    "centroidLat": 26.1433,
+    "centroidLng": 91.7898,
+    "population": 980000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "bfd65df4-6abb-4045-9f2b-e46bd694f826",
+    "name": "Patna District",
+    "regionId": "089eb5fe-4ad7-4f0d-ba7c-a46a1ed83e1f",
+    "centroidLat": 25.5941,
+    "centroidLng": 85.1376,
+    "population": 2000000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "ccf05308-2641-4bad-a729-c8719e95f8c7",
+    "name": "Raipur District",
+    "regionId": "fdf424a8-0511-4044-bad3-f6037c18ceda",
+    "centroidLat": 21.2514,
+    "centroidLng": 81.6296,
+    "population": 1050000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "2bfac1ba-0f67-4a31-8ae2-a361e09a4abe",
+    "name": "Panaji District",
+    "regionId": "a6d9e169-5e43-4bd0-8c27-3d06c0750421",
+    "centroidLat": 15.4909,
+    "centroidLng": 73.8278,
+    "population": 40000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "6c174c1e-b3e7-40a9-a1a4-c18bc77edc66",
+    "name": "Gandhinagar District",
+    "regionId": "c0b69aa9-8104-4ee0-a430-153da8f4c975",
+    "centroidLat": 23.2156,
+    "centroidLng": 72.6369,
+    "population": 300000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "dace415e-41c1-417c-b46f-eecbf284fe16",
+    "name": "Chandigarh District",
+    "regionId": "6d146030-a2b9-4a4a-af46-52ad8c7ceafe",
+    "centroidLat": 30.7333,
+    "centroidLng": 76.7794,
+    "population": 1000000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "548fc877-a661-42b1-adcc-087217db89aa",
+    "name": "Shimla District",
+    "regionId": "2f928fc2-4306-4925-96df-27f4b122c9d5",
+    "centroidLat": 31.1048,
+    "centroidLng": 77.1734,
+    "population": 170000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "513f9d06-a48f-4b36-a1ee-7e1df40d2833",
+    "name": "Ranchi District",
+    "regionId": "0f2fdf9b-48a9-49aa-986f-1ecae7cce87e",
+    "centroidLat": 23.3441,
+    "centroidLng": 85.3096,
+    "population": 1100000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "ce471bc7-78bf-49d5-9334-575a3901fa2d",
+    "name": "Bengaluru District",
+    "regionId": "535bbb9e-0fc3-43a3-a983-a6035d4034f4",
+    "centroidLat": 12.9716,
+    "centroidLng": 77.5946,
+    "population": 8500000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "1d16a4d4-1b88-4946-b9ca-b0c6de274d9d",
+    "name": "Thiruvananthapuram District",
+    "regionId": "b5ff614c-7894-406b-8a21-d238961989f8",
+    "centroidLat": 8.5241,
+    "centroidLng": 76.9366,
+    "population": 750000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "515eeaa6-82ba-4ed0-860f-275d90eba6db",
+    "name": "Bhopal District",
+    "regionId": "f4535619-dcd6-419b-b946-3bcdbd78f69e",
+    "centroidLat": 23.2599,
+    "centroidLng": 77.4126,
+    "population": 1800000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "3158a6b0-ac43-441e-9228-9c68f00c3849",
+    "name": "Mumbai District",
+    "regionId": "a2f31458-b6b0-4a57-8333-2fceef682c01",
+    "centroidLat": 19.076,
+    "centroidLng": 72.8777,
+    "population": 12500000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "b1dfb70b-91e6-469b-b046-2f76b2060ca8",
+    "name": "Imphal District",
+    "regionId": "dd2fdd03-074f-41a7-928b-fb023b6313ff",
+    "centroidLat": 24.817,
+    "centroidLng": 93.9368,
+    "population": 260000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "aa08078f-8f5d-49c5-b2b7-e229f9edb680",
+    "name": "Shillong District",
+    "regionId": "28117524-1ad0-48a8-90ed-3f47e10673fe",
+    "centroidLat": 25.5788,
+    "centroidLng": 91.8933,
+    "population": 140000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "eb6bebdc-ac7a-4a78-a44f-32abefe1d614",
+    "name": "Aizawl District",
+    "regionId": "0feab75b-1ccf-43f8-8ec8-edba7e2cb9b3",
+    "centroidLat": 23.7271,
+    "centroidLng": 92.7176,
+    "population": 290000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "c198e5c6-d6f5-47b3-83a2-45bd7f5e5f8b",
+    "name": "Kohima District",
+    "regionId": "2da629a3-7df2-405c-9206-2d7d2a349bb4",
+    "centroidLat": 25.6751,
+    "centroidLng": 94.1086,
+    "population": 100000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "c282d68c-a87d-47d2-b415-38eee81069f9",
+    "name": "Bhubaneswar District",
+    "regionId": "94e77cdb-8c89-4098-9fd1-a5842ff21a94",
+    "centroidLat": 20.2961,
+    "centroidLng": 85.8245,
+    "population": 840000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "ced4787a-9a81-4538-9134-e245a8fde460",
+    "name": "Chandigarh District",
+    "regionId": "396d30b1-8341-4eca-a293-197436f451c4",
+    "centroidLat": 30.7333,
+    "centroidLng": 76.7794,
+    "population": 1000000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "a5438f96-faba-4127-9172-20a0ed5673ae",
+    "name": "Jaipur District",
+    "regionId": "425f1330-cd59-4bac-864c-4527a5c4e881",
+    "centroidLat": 26.9124,
+    "centroidLng": 75.7873,
+    "population": 3000000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "74cc71dc-f0d4-40de-8c44-2d653511fd46",
+    "name": "Gangtok District",
+    "regionId": "998a8737-058b-4249-aa82-a477e4b41e75",
+    "centroidLat": 27.3389,
+    "centroidLng": 88.6065,
+    "population": 100000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "bdb9071f-d109-43c4-a0f3-13298aba99f8",
+    "name": "Chennai District",
+    "regionId": "1e288da8-fdf7-4180-86ca-100c3d6837c6",
+    "centroidLat": 13.0827,
+    "centroidLng": 80.2707,
+    "population": 7000000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "4742a18c-fcd9-4cb0-b4e8-e605c85cd048",
+    "name": "Hyderabad District",
+    "regionId": "89a56ac8-5547-4a4c-aa8f-218cb8b795b1",
+    "centroidLat": 17.385,
+    "centroidLng": 78.4867,
+    "population": 6800000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "8a80c40c-7b87-40a8-bac7-f3c80122218c",
+    "name": "Agartala District",
+    "regionId": "65417b90-661c-4db3-85f9-4265c6687866",
+    "centroidLat": 23.8315,
+    "centroidLng": 91.2868,
+    "population": 400000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "88cffd63-7d43-47f6-9f2c-6e41a62d8d7b",
+    "name": "Lucknow District",
+    "regionId": "ebc8e2b4-6014-4eb5-9409-e33a968530c1",
+    "centroidLat": 26.8467,
+    "centroidLng": 80.9462,
+    "population": 2800000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "f3ce5819-0dd7-4481-974a-be9aba14d219",
+    "name": "Dehradun District",
+    "regionId": "52584d2f-ac09-4054-89f5-def01d7b5e9f",
+    "centroidLat": 30.3165,
+    "centroidLng": 78.0322,
+    "population": 800000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "80ab928f-4ad4-4c96-a0e9-36fb4396c2eb",
+    "name": "Kolkata District",
+    "regionId": "7a8b89c5-a97e-4026-98df-ebcab9091063",
+    "centroidLat": 22.5726,
+    "centroidLng": 88.3639,
+    "population": 4500000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "cfb21150-0c30-4aaa-8b5d-0ec51c1c76e8",
+    "name": "Port Blair District",
+    "regionId": "18bbe8b7-dd79-4d40-970f-323065fb8a69",
+    "centroidLat": 11.6234,
+    "centroidLng": 92.7265,
+    "population": 100000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "fe7d83a4-3270-42cf-b7b1-b161e2464eda",
+    "name": "Chandigarh District",
+    "regionId": "b5f7c28b-b26a-425b-b29f-b7a6c0a46581",
+    "centroidLat": 30.7333,
+    "centroidLng": 76.7794,
+    "population": 1000000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "0033120b-2dfe-421e-a6e9-e9bf78f5b884",
+    "name": "Daman District",
+    "regionId": "c6110c19-0ad4-4f93-8321-4ca7aab5f20a",
+    "centroidLat": 20.3974,
+    "centroidLng": 72.8328,
+    "population": 50000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "c9572af8-8129-4c2d-bd82-644a27a057a9",
+    "name": "New Delhi District",
+    "regionId": "e814d9aa-7cef-4f2d-abd7-7e47ab80b990",
+    "centroidLat": 28.6139,
+    "centroidLng": 77.209,
+    "population": 11000000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "40c87359-2f43-499c-9316-95177cf96974",
+    "name": "Srinagar District",
+    "regionId": "85e07d88-9fa4-474c-a315-9013798f8db8",
+    "centroidLat": 34.0837,
+    "centroidLng": 74.7973,
+    "population": 1200000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "9789e821-8669-460c-905a-1b57c093e3b2",
+    "name": "Leh District",
+    "regionId": "23b066fd-b45b-44af-af6e-564369b30680",
+    "centroidLat": 34.1526,
+    "centroidLng": 77.5771,
+    "population": 30000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "9b98fc5b-74ab-4989-994a-ca5e56ebb06c",
+    "name": "Kavaratti District",
+    "regionId": "31c41000-5754-4c48-b465-47e41e74792d",
+    "centroidLat": 10.5669,
+    "centroidLng": 72.642,
+    "population": 11000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "c485d8bd-5ff3-4dc8-827c-296d434dc1a7",
+    "name": "Puducherry District",
+    "regionId": "bf77b932-6613-4862-b08f-02ece95d2e2a",
+    "centroidLat": 11.9139,
+    "centroidLng": 79.8145,
+    "population": 250000,
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-01-01T00:00:00Z"
+  }
+]
